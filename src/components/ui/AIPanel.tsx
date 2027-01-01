@@ -1286,9 +1286,9 @@ const AIPanel: React.FC<AIPanelProps> = ({ isOpen, onClose }) => {
 
             {/* Footer */}
             <div style={styles.footer}>
-              <span style={styles.footerInfo}>
-                Powered by MERKTOP
-              </span>
+              <a href="https://merktopai.com" target="_blank" rel="noopener noreferrer" style={styles.footerInfo}>
+                Powered by Merktop AI
+              </a>
               {messages.length > 0 && (
                 <button
                   style={styles.clearButton}
